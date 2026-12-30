@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Modelo baixado automaticamente na primeira execução
+hand_landmarker.task
+
+# Vídeos grandes (use o link ou arraste no README pelo site do GitHub)
+*.mp4
+*.mov
+*.avi
+
+# Editor
+.vscode/
+.idea/
