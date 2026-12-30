@@ -2,7 +2,7 @@
 
 A Python script that uses the webcam to detect my hand and open programs depending on how many fingers I show.
 
-Demo: [add video link]
+Demo: [watch the video here] (https://drive.google.com/file/d/10eUjAaGUypTo34DlufK3IfEglRIJZk4F/view?usp=sharing)
 
 ## How it works
 
